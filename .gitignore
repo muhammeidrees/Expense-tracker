@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+expense_tracker/db.sqlite3
+/db.sqlite3
+*.sqlite3
+.venv/
+djvenv/
+.env
+*.log
+.vscode/
+.idea/
+.DS_Store
+*.tmp
+*.swp
+*~
+download.pem
